@@ -212,6 +212,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const devProjects = document.querySelector('.dev-projects');
     const title = document.getElementById('projects-title');
 
+    // The project tabs are only on the home page
+    if (!uxBtn || !devBtn) return;
+
     uxBtn.addEventListener('click', () => {
         uxBtn.classList.add('active');
         devBtn.classList.remove('active');
@@ -248,21 +251,24 @@ function updateCarouselDisplay() {
   nextBtn.disabled = currentImage === carouselImages.length - 1;
 }
 
-prevBtn.addEventListener("click", () => {
-  if (currentImage > 0) {
-    currentImage--;
-    updateCarouselDisplay();
-  }
-});
+// The carousel is only on the home page
+if (prevBtn && nextBtn) {
+  prevBtn.addEventListener("click", () => {
+    if (currentImage > 0) {
+      currentImage--;
+      updateCarouselDisplay();
+    }
+  });
 
-nextBtn.addEventListener("click", () => {
-  if (currentImage < carouselImages.length - 1) {
-    currentImage++;
-    updateCarouselDisplay();
-  }
-});
+  nextBtn.addEventListener("click", () => {
+    if (currentImage < carouselImages.length - 1) {
+      currentImage++;
+      updateCarouselDisplay();
+    }
+  });
 
-updateCarouselDisplay(); // Initialize
+  updateCarouselDisplay(); // Initialize
+}
 
 // =============================================
 //     Contact Form Submission + Celebration

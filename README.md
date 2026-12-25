@@ -56,7 +56,7 @@ VSCode  – Where the magic happens (and bugs are born)
 © **2024 Mahak Patel** | **All Rights Reserved**  
 This portfolio is **not** open-source. The code contains **hidden markers** (because *great artists protect their work*).  
 
-**Want to reuse something?** [Ask first](mailto:your-email@example.com).  
+**Want to reuse something?** [Ask first](mailto:mahakpateluiux@gmail.com).  
 **Clone without permission?** May your CSS never align. 😉  
 
 ---

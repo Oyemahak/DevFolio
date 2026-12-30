@@ -564,6 +564,19 @@ header {
   transform: scale(1.15);
 }
 
+/* Four icons: two rows of two on desktop, one row on tablet */
+@media (min-width: 993px) {
+  .skills-icons.four-icons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+  .skills-icons.four-icons {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
 /* Theme Adaptations */
 .default-theme .skills-category {
   background-color: #2D3748;
